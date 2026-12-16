@@ -1,0 +1,6 @@
+# CIFAR-10 dataset (auto-downloaded by train_animal_classifier.py)
+data/
+
+# Python cache
+__pycache__/
+*.py[cod]
